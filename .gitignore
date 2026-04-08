@@ -5,6 +5,7 @@ __pycache__/
 
 
 *.ipynb
+*.pt
 # C extensions
 *.so
 
